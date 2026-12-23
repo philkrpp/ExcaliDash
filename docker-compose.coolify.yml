@@ -41,7 +41,7 @@ services:
       SNAPSHOT_RETENTION_DAYS: "30"
     volumes:
       - backend-data:/app/prisma
-    mem_limit: 768m
+    mem_limit: 512m
     memswap_limit: 960m
     mem_reservation: 256m
     cpus: 2
